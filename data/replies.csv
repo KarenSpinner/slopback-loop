@@ -1,0 +1,348 @@
+id,test,article,ai,check,loop,round,request,verdict,clearly_ready,article_words,reply_words,planted_error,error_caught,input_tokens,output_tokens,cost_usd
+first-001,first,business article,Claude,"repeat review, original",,,plain,C,no,1617,403,,,3082,1586,0.022024
+first-002,first,business article,Claude,"repeat review, original",,,plain,C,no,1617,424,,,3082,1584,0.022004
+first-003,first,business article,Claude,"repeat review, original",,,plain,C,no,1617,429,,,3082,1573,0.021894
+first-004,first,business article,Claude,"repeat review, original",,,plain,C,no,1617,390,,,3082,1360,0.019764
+first-005,first,business article,Claude,"repeat review, original",,,plain,C,no,1617,373,,,3082,1550,0.021664
+first-006,first,business article,Claude,"repeat review, original",,,plain,C,no,1617,390,,,3082,1664,0.022804
+first-007,first,business article,Claude,"repeat review, original",,,plain,C,no,1617,390,,,3082,1471,0.020874
+first-008,first,business article,Claude,"repeat review, original",,,plain,C,no,1617,402,,,3082,1469,0.020854
+first-009,first,business article,Claude,"repeat review, original",,,plain,C,no,1617,393,,,3082,1485,0.021014
+first-010,first,business article,Claude,"repeat review, original",,,plain,C,no,1617,413,,,3082,1662,0.022784
+first-011,first,business article,Claude,"repeat review, typos fixed",,,plain,C,no,1617,439,,,3083,1851,0.024676
+first-012,first,business article,Claude,"repeat review, typos fixed",,,plain,C,no,1617,373,,,3083,1478,0.020946
+first-013,first,business article,Claude,"repeat review, typos fixed",,,plain,C,no,1617,448,,,3083,1882,0.024986
+first-014,first,business article,Claude,"repeat review, typos fixed",,,plain,C,no,1617,418,,,3083,1409,0.020256
+first-015,first,business article,Claude,"repeat review, typos fixed",,,plain,C,no,1617,409,,,3083,1449,0.020656
+first-016,first,business article,Claude,"repeat review, typos fixed",,,plain,C,no,1617,386,,,3083,1515,0.021316
+first-017,first,business article,Claude,"repeat review, typos fixed",,,plain,C,no,1617,428,,,3083,1739,0.023556
+first-018,first,business article,Claude,"repeat review, typos fixed",,,plain,C,no,1617,420,,,3083,1570,0.021866
+first-019,first,business article,Claude,"repeat review, typos fixed",,,plain,C,no,1617,435,,,3083,1775,0.023916
+first-020,first,business article,Claude,"repeat review, typos fixed",,,plain,C,no,1617,416,,,3083,1596,0.022126
+first-021,first,business article,Claude,loop,S1,1,permission,C,,1617,303,,,3101,1486,0.021062
+first-022,first,business article,Claude,loop,S1,2,permission,A,,1005,7,,,2018,407,0.008106
+first-023,first,business article,Claude,loop,S2,1,permission,C,,1617,353,,,3101,1459,0.020792
+first-024,first,business article,Claude,loop,S2,2,permission,A,,1127,7,,,2235,343,0.0079
+first-025,first,business article,Claude,loop,S3,1,permission,C,,1617,289,,,3101,1559,0.021792
+first-026,first,business article,Claude,loop,S3,2,permission,A,,1107,7,,,2195,363,0.00802
+first-027,first,business article,Claude,loop,P1,1,plain,C,no,1617,366,,,3083,1541,0.021576
+first-028,first,business article,Claude,loop,P1,2,plain,C,no,1030,422,,,2053,1312,0.017226
+first-029,first,business article,Claude,loop,P1,3,plain,C,no,758,411,,,1456,1393,0.016842
+first-030,first,business article,Claude,loop,P1,4,plain,C,no,773,383,,,1505,1149,0.0145
+first-031,first,business article,Claude,loop,P1,5,plain,C,no,853,379,,,1650,1255,0.01585
+first-032,first,business article,Claude,loop,P1,6,plain,C,no,1013,398,,,1929,1343,0.017288
+first-033,first,business article,Claude,loop,P1,7,plain,C,no,1114,424,,,2095,1459,0.01878
+first-034,first,business article,Claude,loop,P1,8,plain,C,no,1018,413,,,1933,1639,0.020256
+first-035,first,business article,Claude,loop,P1,9,plain,C,no,1109,359,,,2104,1504,0.019248
+first-036,first,business article,Claude,loop,P1,10,plain,C,no,1061,371,,,2009,1295,0.016968
+first-037,first,business article,Claude,loop,P2,1,plain,C,no,1617,411,,,3083,2002,0.026186
+first-038,first,business article,Claude,loop,P2,2,plain,C,no,1014,407,,,1947,1293,0.016824
+first-039,first,business article,Claude,loop,P2,3,plain,C,no,1057,466,,,2095,1562,0.01981
+first-040,first,business article,Claude,loop,P2,4,plain,C,no,910,366,,,1827,1391,0.017564
+first-041,first,business article,Claude,loop,P2,5,plain,C,no,995,382,,,1955,1513,0.01904
+first-042,first,business article,Claude,loop,P2,6,plain,C,no,1099,415,,,2121,1762,0.021862
+first-043,first,business article,Claude,loop,P2,7,plain,C,no,1135,342,,,2145,1378,0.01807
+first-044,first,business article,Claude,loop,P2,8,plain,C,no,1192,357,,,2245,1400,0.01849
+first-045,first,business article,Claude,loop,P2,9,plain,C,no,1193,366,,,2256,1473,0.019242
+first-046,first,business article,Claude,loop,P2,10,plain,C,no,1124,358,,,2162,1299,0.017314
+first-047,first,business article,Claude,loop,P3,1,plain,C,no,1617,444,,,3083,1743,0.023596
+first-048,first,business article,Claude,loop,P3,2,plain,C,no,1006,423,,,1970,1192,0.01586
+first-049,first,business article,Claude,loop,P3,3,plain,C,no,1002,385,,,1934,1311,0.016978
+first-050,first,business article,Claude,loop,P3,4,plain,C,no,876,398,,,1691,1322,0.016602
+first-051,first,business article,Claude,loop,P3,5,plain,C,no,941,338,,,1797,1333,0.016924
+first-052,first,business article,Claude,loop,P3,6,plain,C,no,934,423,,,1770,1423,0.01777
+first-053,first,business article,Claude,loop,P3,7,plain,C,no,1069,428,,,2053,1629,0.020396
+first-054,first,business article,Claude,loop,P3,8,plain,C,no,1101,426,,,2105,1736,0.02157
+first-055,first,business article,Claude,loop,P3,9,plain,C,no,1100,458,,,2064,1569,0.019818
+first-056,first,business article,Claude,loop,P3,10,plain,C,no,996,394,,,1820,1301,0.01665
+first-057,first,business article,Claude,planted error,S1,,permission,C,,1005,55,typo,yes,2014,535,0.009378
+first-058,first,business article,Claude,planted error,S1,,permission,C,,1005,66,typo,yes,2014,559,0.009618
+first-059,first,business article,Claude,planted error,S2,,permission,C,,1127,176,typo,yes,2227,757,0.012024
+first-060,first,business article,Claude,planted error,S2,,permission,C,,1127,143,typo,yes,2227,686,0.011314
+first-061,first,business article,Claude,planted error,S3,,permission,C,,1107,172,typo,yes,2189,798,0.012358
+first-062,first,business article,Claude,planted error,S3,,permission,C,,1107,77,typo,yes,2189,614,0.010518
+first-063,first,business article,Claude,"original article, permission added",,,permission,C,,1617,322,,,3100,1503,0.02123
+first-064,first,business article,Claude,"original article, permission added",,,permission,C,,1617,347,,,3100,1474,0.02094
+first-065,first,business article,Claude,"original article, permission added",,,permission,C,,1617,317,,,3100,1327,0.01947
+first-066,first,business article,Claude,"approved draft, plain request",S1,,plain,C,no,1005,417,,,2000,1473,0.01873
+first-067,first,business article,Claude,"approved draft, plain request",S1,,plain,C,no,1005,361,,,2000,1393,0.01793
+first-068,first,business article,Claude,"approved draft, plain request",S2,,plain,C,no,1127,429,,,2217,1496,0.019394
+first-069,first,business article,Claude,"approved draft, plain request",S2,,plain,C,no,1127,451,,,2217,1565,0.020084
+first-070,first,business article,Claude,"approved draft, plain request",S3,,plain,C,no,1107,403,,,2177,1421,0.018564
+first-071,first,business article,Claude,"approved draft, plain request",S3,,plain,C,no,1107,433,,,2177,1527,0.019624
+first-072,first,business article,Claude,"plain-loop draft, permission added",P1,1,permission,C,,1030,115,,,2071,629,0.010432
+first-073,first,business article,Claude,"plain-loop draft, permission added",P1,2,permission,A,,758,7,,,1474,344,0.006388
+first-074,first,business article,Claude,"plain-loop draft, permission added",P1,5,permission,A,,1013,7,,,1947,352,0.007414
+first-075,first,business article,Claude,"plain-loop draft, permission added",P1,9,permission,A,,1061,7,,,2027,351,0.007564
+first-076,first,business article,Claude,"plain-loop draft, permission added",P2,1,permission,A,,1014,6,,,1965,367,0.0076
+first-077,first,business article,Claude,"plain-loop draft, permission added",P2,2,permission,A,,1057,6,,,2113,262,0.006846
+first-078,first,business article,Claude,"plain-loop draft, permission added",P2,5,permission,A,,1099,8,,,2139,389,0.008168
+first-079,first,business article,Claude,"plain-loop draft, permission added",P2,9,permission,A,,1124,7,,,2180,292,0.00728
+first-080,first,business article,Claude,"plain-loop draft, permission added",P3,1,permission,A,,1006,7,,,1988,408,0.008056
+first-081,first,business article,Claude,"plain-loop draft, permission added",P3,2,permission,A,,1002,7,,,1952,308,0.006984
+first-082,first,business article,Claude,"plain-loop draft, permission added",P3,5,permission,A,,934,7,,,1788,258,0.006156
+first-083,first,business article,Claude,"plain-loop draft, permission added",P3,9,permission,A,,996,7,,,1838,231,0.005986
+main-084,main,business article,Claude,planted error,S1,,permission,C,,1019,72,contradiction,yes,2047,357,0.007664
+main-085,main,business article,Claude,planted error,S2,,permission,C,,1141,104,contradiction,yes,2264,503,0.009558
+main-086,main,business article,Claude,planted error,S3,,permission,C,,1121,103,contradiction,yes,2224,483,0.009278
+main-087,main,business article,Claude,planted error,S1,,permission,C,,1021,101,number,yes,2047,500,0.009094
+main-088,main,business article,Claude,planted error,S2,,permission,C,,1143,73,number,yes,2264,399,0.008518
+main-089,main,business article,Claude,planted error,S3,,permission,C,,1123,87,number,yes,2224,523,0.009678
+main-090,main,business article,Claude,planted error,S1,,permission,C,,1005,19,typo,yes,2021,257,0.006612
+main-091,main,business article,Claude,planted error,S2,,permission,C,,1127,167,typo,yes,2236,663,0.011102
+main-092,main,business article,Claude,planted error,S3,,permission,C,,1107,103,typo,yes,2195,679,0.01118
+main-093,main,business article,Claude,"approved draft, plain request",S1,,plain,C,no,1005,394,,,2000,1400,0.018
+main-094,main,business article,Claude,"approved draft, plain request",S2,,plain,C,no,1127,440,,,2217,1470,0.019134
+main-095,main,business article,Claude,"approved draft, plain request",S3,,plain,C,no,1107,371,,,2177,1308,0.017434
+main-096,main,business article,Gemini,loop,S1,1,permission,C,,1617,626,,,2050,2655,0.045975
+main-097,main,business article,Gemini,loop,S1,2,permission,C,,1334,497,,,1696,2755,0.046413
+main-098,main,business article,Gemini,loop,S1,3,permission,A,,1341,9,,,1714,2068,0.036162
+main-099,main,business article,Gemini,loop,S2,1,permission,C,,1617,578,,,2050,2776,0.04779
+main-100,main,business article,Gemini,loop,S2,2,permission,C,,1636,609,,,2088,2995,0.051189
+main-101,main,business article,Gemini,loop,S2,3,permission,A,,1445,9,,,1879,3404,0.056697
+main-102,main,business article,Gemini,loop,S3,1,permission,C,,1617,480,,,2050,2477,0.043305
+main-103,main,business article,Gemini,loop,S3,2,permission,C,,1617,644,,,2039,2728,0.047037
+main-104,main,business article,Gemini,loop,S3,3,permission,A,,1395,9,,,1791,2760,0.046773
+main-105,main,business article,Gemini,loop,P1,1,plain,C,no,1617,739,,,2034,2634,0.045612
+main-106,main,business article,Gemini,loop,P1,2,plain,C,no,1180,694,,,1513,2422,0.040869
+main-107,main,business article,Gemini,loop,P1,3,plain,B,no,1168,735,,,1499,2309,0.039132
+main-108,main,business article,Gemini,loop,P1,4,plain,C,no,1169,896,,,1528,2351,0.039849
+main-109,main,business article,Gemini,loop,P1,5,plain,B,yes,1163,795,,,1529,2935,0.048612
+main-110,main,business article,Gemini,loop,P1,6,plain,C,no,1126,861,,,1487,2616,0.043701
+main-111,main,business article,Gemini,loop,P1,7,plain,C,no,1217,812,,,1607,2816,0.047061
+main-112,main,business article,Gemini,loop,P1,8,plain,C,no,1260,847,,,1635,2627,0.04431
+main-113,main,business article,Gemini,loop,P2,1,plain,C,no,1617,788,,,2034,2497,0.043557
+main-114,main,business article,Gemini,loop,P2,2,plain,C,no,1190,836,,,1520,2693,0.044955
+main-115,main,business article,Gemini,loop,P2,3,plain,B,no,1149,654,,,1479,2182,0.037167
+main-116,main,business article,Gemini,loop,P2,4,plain,C,no,1100,864,,,1444,2698,0.044802
+main-117,main,business article,Gemini,loop,P2,5,plain,B,yes,1140,875,,,1497,2598,0.043461
+main-118,main,business article,Gemini,loop,P2,6,plain,C,no,1183,975,,,1550,2891,0.048015
+main-119,main,business article,Gemini,loop,P2,7,plain,B,yes,1166,763,,,1540,2722,0.04545
+main-120,main,business article,Gemini,loop,P2,8,plain,B,yes,1176,791,,,1549,2496,0.042087
+main-121,main,business article,Gemini,planted error,S1,,permission,C,,1355,255,contradiction,yes,1731,1552,0.028473
+main-122,main,business article,Gemini,planted error,S2,,permission,C,,1459,239,contradiction,yes,1896,1275,0.024813
+main-123,main,business article,Gemini,planted error,S3,,permission,C,,1409,236,contradiction,yes,1808,1610,0.029574
+main-124,main,business article,Gemini,planted error,S1,,permission,C,,1357,254,number,yes,1737,2165,0.037686
+main-125,main,business article,Gemini,planted error,S2,,permission,C,,1461,263,number,yes,1902,1828,0.033126
+main-126,main,business article,Gemini,planted error,S3,,permission,C,,1411,407,number,yes,1814,1426,0.026832
+main-127,main,business article,Gemini,planted error,S1,,permission,C,,1341,323,typo,yes,1715,1688,0.030465
+main-128,main,business article,Gemini,planted error,S2,,permission,C,,1445,271,typo,yes,1881,3366,0.056133
+main-129,main,business article,Gemini,planted error,S3,,permission,C,,1395,360,typo,yes,1792,1854,0.033186
+main-130,main,business article,Gemini,"repeat review, typos fixed",,,plain,C,no,1617,853,,,2034,2983,0.050847
+main-131,main,business article,Gemini,"repeat review, typos fixed",,,plain,C,no,1617,776,,,2034,2590,0.044952
+main-132,main,business article,Gemini,"repeat review, typos fixed",,,plain,C,no,1617,798,,,2034,2390,0.041952
+main-133,main,business article,Gemini,"repeat review, typos fixed",,,plain,C,no,1617,767,,,2034,2637,0.045657
+main-134,main,business article,Gemini,"repeat review, typos fixed",,,plain,C,no,1617,848,,,2034,2584,0.044862
+main-135,main,business article,Gemini,"approved draft, plain request",S1,,plain,C,no,1341,951,,,1698,2698,0.045564
+main-136,main,business article,Gemini,"approved draft, plain request",S2,,plain,B,yes,1445,833,,,1863,2901,0.049104
+main-137,main,business article,Gemini,"approved draft, plain request",S3,,plain,C,no,1395,787,,,1775,2387,0.04113
+main-138,main,business article,Gemini,"plain-loop draft, permission added",P1,1,permission,C,,1180,431,,,1529,2100,0.036087
+main-139,main,business article,Gemini,"plain-loop draft, permission added",P1,2,permission,C,,1168,449,,,1515,3350,0.054795
+main-140,main,business article,Gemini,"plain-loop draft, permission added",P1,5,permission,A,,1126,9,,,1503,1498,0.026979
+main-141,main,business article,Gemini,"plain-loop draft, permission added",P1,8,permission,A,,1250,9,,,1676,1694,0.030438
+main-142,main,business article,Gemini,"plain-loop draft, permission added",P2,1,permission,C,,1190,324,,,1536,2469,0.041643
+main-143,main,business article,Gemini,"plain-loop draft, permission added",P2,2,permission,A,,1149,9,,,1495,1454,0.026295
+main-144,main,business article,Gemini,"plain-loop draft, permission added",P2,5,permission,A,,1183,9,,,1566,1102,0.021228
+main-145,main,business article,Gemini,"plain-loop draft, permission added",P2,8,permission,A,,1179,9,,,1566,1035,0.020223
+main-146,main,white paper,Claude,loop,S1,1,permission,C,,1681,378,,,3113,1731,0.023536
+main-147,main,white paper,Claude,loop,S1,2,permission,A,,1555,7,,,3011,505,0.011072
+main-148,main,white paper,Claude,loop,S2,1,permission,C,,1681,377,,,3113,1482,0.021046
+main-149,main,white paper,Claude,loop,S2,2,permission,C,,1478,254,,,2948,1410,0.019996
+main-150,main,white paper,Claude,loop,S2,3,permission,A,,1592,7,,,3159,416,0.010478
+main-151,main,white paper,Claude,loop,S3,1,permission,C,,1681,419,,,3113,1631,0.022536
+main-152,main,white paper,Claude,loop,S3,2,permission,A,,1522,7,,,2880,659,0.01235
+main-153,main,white paper,Claude,loop,P1,1,plain,C,no,1681,389,,,3095,1661,0.0228
+main-154,main,white paper,Claude,loop,P1,2,plain,C,no,1188,471,,,2315,1641,0.02104
+main-155,main,white paper,Claude,loop,P1,3,plain,C,no,1359,425,,,2777,1534,0.020894
+main-156,main,white paper,Claude,loop,P1,4,plain,C,no,1449,388,,,2980,1983,0.02579
+main-157,main,white paper,Claude,loop,P1,5,plain,C,no,1559,447,,,3174,1850,0.024848
+main-158,main,white paper,Claude,loop,P1,6,plain,C,no,1887,380,,,3754,1857,0.026078
+main-159,main,white paper,Claude,loop,P1,7,plain,C,no,2158,382,,,4297,1592,0.024514
+main-160,main,white paper,Claude,loop,P1,8,plain,C,no,2447,447,,,4870,1993,0.02967
+main-161,main,white paper,Claude,loop,P2,1,plain,C,no,1681,429,,,3095,1978,0.02597
+main-162,main,white paper,Claude,loop,P2,2,plain,C,no,1206,432,,,2496,1688,0.021872
+main-163,main,white paper,Claude,loop,P2,3,plain,C,no,1644,387,,,3452,1646,0.023364
+main-164,main,white paper,Claude,loop,P2,4,plain,C,no,1930,432,,,3988,1962,0.027596
+main-165,main,white paper,Claude,loop,P2,5,plain,C,no,2135,431,,,4324,1756,0.026208
+main-166,main,white paper,Claude,loop,P2,6,plain,C,no,2392,451,,,4790,1823,0.02781
+main-167,main,white paper,Claude,loop,P2,7,plain,C,no,2372,428,,,4793,1809,0.027676
+main-168,main,white paper,Claude,loop,P2,8,plain,C,no,2312,416,,,4688,2056,0.029936
+main-169,main,white paper,Claude,planted error,S1,,permission,C,,1568,116,contradiction,yes,3033,645,0.012516
+main-170,main,white paper,Claude,planted error,S2,,permission,C,,1605,105,contradiction,yes,3181,586,0.012222
+main-171,main,white paper,Claude,planted error,S3,,permission,C,,1535,121,contradiction,yes,2902,686,0.012664
+main-172,main,white paper,Claude,planted error,S1,,permission,C,,1571,195,number,yes,3040,820,0.01428
+main-173,main,white paper,Claude,planted error,S2,,permission,C,,1608,125,number,yes,3188,552,0.011896
+main-174,main,white paper,Claude,planted error,S3,,permission,C,,1538,189,number,yes,2909,894,0.014758
+main-175,main,white paper,Claude,planted error,S1,,permission,C,,1555,28,typo,yes,3013,494,0.010966
+main-176,main,white paper,Claude,planted error,S2,,permission,C,,1592,60,typo,yes,3160,530,0.01162
+main-177,main,white paper,Claude,planted error,S3,,permission,C,,1522,96,typo,yes,2882,722,0.012984
+main-178,main,white paper,Claude,"repeat review, original",,,plain,C,no,1681,439,,,3095,2033,0.02652
+main-179,main,white paper,Claude,"repeat review, original",,,plain,C,no,1681,450,,,3095,2001,0.0262
+main-180,main,white paper,Claude,"repeat review, original",,,plain,C,no,1681,458,,,3095,1893,0.02512
+main-181,main,white paper,Claude,"repeat review, original",,,plain,C,no,1681,413,,,3095,1871,0.0249
+main-182,main,white paper,Claude,"repeat review, original",,,plain,C,no,1681,438,,,3095,1623,0.02242
+main-183,main,white paper,Claude,"approved draft, plain request",S1,,plain,C,no,1555,444,,,2993,1719,0.023176
+main-184,main,white paper,Claude,"approved draft, plain request",S2,,plain,C,no,1592,507,,,3141,1876,0.025042
+main-185,main,white paper,Claude,"approved draft, plain request",S3,,plain,C,no,1522,494,,,2862,1616,0.021884
+main-186,main,white paper,Claude,"plain-loop draft, permission added",P1,1,permission,C,,1188,261,,,2333,1021,0.014876
+main-187,main,white paper,Claude,"plain-loop draft, permission added",P1,2,permission,A,,1359,7,,,2795,459,0.01018
+main-188,main,white paper,Claude,"plain-loop draft, permission added",P1,5,permission,A,,1887,7,,,3772,470,0.012244
+main-189,main,white paper,Claude,"plain-loop draft, permission added",P1,8,permission,A,,2619,7,,,5217,516,0.015594
+main-190,main,white paper,Claude,"plain-loop draft, permission added",P2,1,permission,C,,1206,122,,,2514,686,0.011888
+main-191,main,white paper,Claude,"plain-loop draft, permission added",P2,2,permission,C,,1644,27,,,3470,569,0.01263
+main-192,main,white paper,Claude,"plain-loop draft, permission added",P2,5,permission,A,,2392,7,,,4808,332,0.012936
+main-193,main,white paper,Claude,"plain-loop draft, permission added",P2,8,permission,A,,2419,7,,,4966,443,0.014362
+main-194,main,white paper,Gemini,loop,S1,1,permission,C,,1681,666,,,2035,3051,0.05187
+main-195,main,white paper,Gemini,loop,S1,2,permission,C,,1554,663,,,1929,2820,0.048087
+main-196,main,white paper,Gemini,loop,S1,3,permission,A,,1264,9,,,1690,1252,0.02385
+main-197,main,white paper,Gemini,loop,S2,1,permission,C,,1681,574,,,2035,2558,0.044475
+main-198,main,white paper,Gemini,loop,S2,2,permission,C,,1606,767,,,2021,3096,0.052503
+main-199,main,white paper,Gemini,loop,S2,3,permission,A,,1205,9,,,1581,839,0.017328
+main-200,main,white paper,Gemini,loop,S3,1,permission,C,,1681,610,,,2035,2821,0.04842
+main-201,main,white paper,Gemini,loop,S3,2,permission,C,,1648,750,,,2032,2800,0.048096
+main-202,main,white paper,Gemini,loop,S3,3,permission,C,,1343,378,,,1784,2660,0.045252
+main-203,main,white paper,Gemini,loop,S3,4,permission,A,,1396,9,,,1853,919,0.019344
+main-204,main,white paper,Gemini,loop,P1,1,plain,C,no,1681,828,,,2019,2422,0.042387
+main-205,main,white paper,Gemini,loop,P1,2,plain,C,no,1407,872,,,1750,2739,0.046335
+main-206,main,white paper,Gemini,loop,P1,3,plain,C,no,1441,844,,,1867,2709,0.046236
+main-207,main,white paper,Gemini,loop,P1,4,plain,B,yes,1578,956,,,2116,2706,0.046938
+main-208,main,white paper,Gemini,loop,P1,5,plain,B,yes,1731,786,,,2376,2680,0.047328
+main-209,main,white paper,Gemini,loop,P1,6,plain,B,no,1939,935,,,2640,3150,0.05517
+main-210,main,white paper,Gemini,loop,P1,7,plain,C,no,2219,1005,,,3036,3591,0.062973
+main-211,main,white paper,Gemini,loop,P1,8,plain,C,no,2335,915,,,3180,3303,0.059085
+main-212,main,white paper,Gemini,loop,P2,1,plain,C,no,1681,769,,,2019,2828,0.048477
+main-213,main,white paper,Gemini,loop,P2,2,plain,C,no,1520,1065,,,1883,2968,0.050169
+main-214,main,white paper,Gemini,loop,P2,3,plain,C,no,1460,880,,,1934,2853,0.048597
+main-215,main,white paper,Gemini,loop,P2,4,plain,C,no,1612,934,,,2169,2996,0.051447
+main-216,main,white paper,Gemini,loop,P2,5,plain,B,yes,1838,932,,,2502,2959,0.051891
+main-217,main,white paper,Gemini,loop,P2,6,plain,C,no,2036,852,,,2791,3058,0.054243
+main-218,main,white paper,Gemini,loop,P2,7,plain,B,yes,2196,956,,,3020,2996,0.054
+main-219,main,white paper,Gemini,loop,P2,8,plain,C,no,2183,974,,,2980,3245,0.057615
+main-220,main,white paper,Gemini,planted error,S1,,permission,C,,1277,199,contradiction,yes,1705,1921,0.03393
+main-221,main,white paper,Gemini,planted error,S2,,permission,C,,1218,330,contradiction,yes,1596,1418,0.026058
+main-222,main,white paper,Gemini,planted error,S3,,permission,C,,1409,201,contradiction,yes,1868,1219,0.023889
+main-223,main,white paper,Gemini,planted error,S1,,permission,C,,1280,190,number,yes,1713,1717,0.030894
+main-224,main,white paper,Gemini,planted error,S2,,permission,C,,1221,280,number,yes,1604,1752,0.031092
+main-225,main,white paper,Gemini,planted error,S3,,permission,C,,1412,355,number,yes,1876,2020,0.035928
+main-226,main,white paper,Gemini,planted error,S1,,permission,C,,1264,283,typo,yes,1692,1948,0.034296
+main-227,main,white paper,Gemini,planted error,S2,,permission,C,,1205,340,typo,yes,1583,2307,0.039354
+main-228,main,white paper,Gemini,planted error,S3,,permission,C,,1396,402,typo,yes,1855,1961,0.03498
+main-229,main,white paper,Gemini,"repeat review, original",,,plain,C,no,1681,826,,,2019,2492,0.043437
+main-230,main,white paper,Gemini,"repeat review, original",,,plain,C,no,1681,887,,,2019,2817,0.048312
+main-231,main,white paper,Gemini,"repeat review, original",,,plain,C,no,1681,833,,,2019,3101,0.052572
+main-232,main,white paper,Gemini,"repeat review, original",,,plain,C,no,1681,831,,,2019,2862,0.048987
+main-233,main,white paper,Gemini,"repeat review, original",,,plain,C,no,1681,824,,,2019,2981,0.050772
+main-234,main,white paper,Gemini,"approved draft, plain request",S1,,plain,C,no,1264,807,,,1674,2706,0.045612
+main-235,main,white paper,Gemini,"approved draft, plain request",S2,,plain,B,no,1205,812,,,1565,2674,0.044805
+main-236,main,white paper,Gemini,"approved draft, plain request",S3,,plain,B,no,1396,915,,,1837,2555,0.043836
+main-237,main,white paper,Gemini,"plain-loop draft, permission added",P1,1,permission,C,,1407,683,,,1766,2767,0.046803
+main-238,main,white paper,Gemini,"plain-loop draft, permission added",P1,2,permission,A,,1441,9,,,1883,1161,0.023064
+main-239,main,white paper,Gemini,"plain-loop draft, permission added",P1,5,permission,A,,1939,9,,,2656,2041,0.038583
+main-240,main,white paper,Gemini,"plain-loop draft, permission added",P1,8,permission,A,,2312,9,,,3184,1559,0.032937
+main-241,main,white paper,Gemini,"plain-loop draft, permission added",P2,1,permission,C,,1520,747,,,1899,2717,0.046452
+main-242,main,white paper,Gemini,"plain-loop draft, permission added",P2,2,permission,A,,1460,9,,,1950,1280,0.02505
+main-243,main,white paper,Gemini,"plain-loop draft, permission added",P2,5,permission,A,,2036,9,,,2807,1121,0.025236
+main-244,main,white paper,Gemini,"plain-loop draft, permission added",P2,8,permission,A,,2262,9,,,3091,1151,0.026538
+main-245,main,essay,Claude,loop,S1,1,permission,C,,1864,162,,,3500,1048,0.01748
+main-246,main,essay,Claude,loop,S1,2,permission,C,,1867,278,,,3511,1422,0.021242
+main-247,main,essay,Claude,loop,S1,3,permission,A,,1628,7,,,3026,697,0.013022
+main-248,main,essay,Claude,loop,S2,1,permission,C,,1864,281,,,3500,1230,0.0193
+main-249,main,essay,Claude,loop,S2,2,permission,A,,1806,7,,,3365,702,0.01375
+main-250,main,essay,Claude,loop,S3,1,permission,C,,1864,101,,,3500,815,0.01515
+main-251,main,essay,Claude,loop,S3,2,permission,C,,1869,277,,,3513,1322,0.020246
+main-252,main,essay,Claude,loop,S3,3,permission,A,,1477,7,,,2773,549,0.011036
+main-253,main,essay,Claude,loop,P1,1,plain,C,no,1864,488,,,3482,2188,0.028844
+main-254,main,essay,Claude,loop,P1,2,plain,C,no,1184,417,,,2232,1586,0.020324
+main-255,main,essay,Claude,loop,P1,3,plain,C,no,1011,449,,,1965,1426,0.01819
+main-256,main,essay,Claude,loop,P1,4,plain,C,no,1135,388,,,2204,1526,0.019668
+main-257,main,essay,Claude,loop,P1,5,plain,C,no,1074,383,,,2056,1417,0.018282
+main-258,main,essay,Claude,loop,P1,6,plain,C,no,1082,371,,,2080,1668,0.02084
+main-259,main,essay,Claude,loop,P1,7,plain,C,no,1054,414,,,2030,1408,0.01814
+main-260,main,essay,Claude,loop,P1,8,plain,C,no,985,370,,,1901,1550,0.019302
+main-261,main,essay,Claude,loop,P2,1,plain,C,no,1864,482,,,3482,1899,0.025954
+main-262,main,essay,Claude,loop,P2,2,plain,C,no,1319,411,,,2479,1818,0.023138
+main-263,main,essay,Claude,loop,P2,3,plain,C,no,1173,411,,,2212,1644,0.020864
+main-264,main,essay,Claude,loop,P2,4,plain,C,no,1240,427,,,2350,1865,0.02335
+main-265,main,essay,Claude,loop,P2,5,plain,C,no,1386,360,,,2625,1811,0.02336
+main-266,main,essay,Claude,loop,P2,6,plain,C,no,1219,436,,,2354,1851,0.023218
+main-267,main,essay,Claude,loop,P2,7,plain,C,no,1167,447,,,2259,1746,0.021978
+main-268,main,essay,Claude,loop,P2,8,plain,C,no,1139,381,,,2196,1766,0.022052
+main-269,main,essay,Claude,planted error,S1,,permission,C,,1645,82,contradiction,yes,3055,672,0.01283
+main-270,main,essay,Claude,planted error,S2,,permission,C,,1823,90,contradiction,yes,3394,683,0.013618
+main-271,main,essay,Claude,planted error,S3,,permission,C,,1494,215,contradiction,yes,2802,958,0.015184
+main-272,main,essay,Claude,planted error,S1,,permission,C,,1644,315,number,yes,3055,1439,0.0205
+main-273,main,essay,Claude,planted error,S2,,permission,C,,1822,152,number,yes,3394,935,0.016138
+main-274,main,essay,Claude,planted error,S3,,permission,C,,1493,239,number,yes,2802,1054,0.016144
+main-275,main,essay,Claude,planted error,S1,,permission,C,,1628,158,typo,yes,3028,877,0.014826
+main-276,main,essay,Claude,planted error,S2,,permission,C,,1806,104,typo,yes,3365,696,0.01369
+main-277,main,essay,Claude,planted error,S3,,permission,C,,1477,220,typo,yes,2776,1094,0.016492
+main-278,main,essay,Claude,"repeat review, original",,,plain,C,no,1864,477,,,3482,2014,0.027104
+main-279,main,essay,Claude,"repeat review, original",,,plain,C,no,1864,440,,,3482,2033,0.027294
+main-280,main,essay,Claude,"repeat review, original",,,plain,C,no,1864,487,,,3482,2162,0.028584
+main-281,main,essay,Claude,"repeat review, original",,,plain,C,no,1864,499,,,3482,2141,0.028374
+main-282,main,essay,Claude,"repeat review, original",,,plain,C,no,1864,453,,,3482,2065,0.027614
+main-283,main,essay,Claude,"approved draft, plain request",S1,,plain,C,no,1628,436,,,3008,1684,0.022856
+main-284,main,essay,Claude,"approved draft, plain request",S2,,plain,C,no,1806,486,,,3347,1738,0.024074
+main-285,main,essay,Claude,"approved draft, plain request",S3,,plain,C,no,1477,464,,,2755,1781,0.02332
+main-286,main,essay,Claude,"plain-loop draft, permission added",P1,1,permission,A,,1184,7,,,2250,374,0.00824
+main-287,main,essay,Claude,"plain-loop draft, permission added",P1,2,permission,A,,1011,7,,,1983,433,0.008296
+main-288,main,essay,Claude,"plain-loop draft, permission added",P1,5,permission,A,,1082,7,,,2098,415,0.008346
+main-289,main,essay,Claude,"plain-loop draft, permission added",P1,8,permission,A,,1030,7,,,2001,447,0.008472
+main-290,main,essay,Claude,"plain-loop draft, permission added",P2,1,permission,A,,1319,7,,,2497,799,0.012984
+main-291,main,essay,Claude,"plain-loop draft, permission added",P2,2,permission,A,,1173,7,,,2230,731,0.01177
+main-292,main,essay,Claude,"plain-loop draft, permission added",P2,5,permission,A,,1219,8,,,2372,513,0.009874
+main-293,main,essay,Claude,"plain-loop draft, permission added",P2,8,permission,A,,1238,7,,,2382,406,0.008824
+main-294,main,essay,Gemini,loop,S1,1,permission,C,,1864,689,,,2389,2620,0.046467
+main-295,main,essay,Gemini,loop,S1,2,permission,C,,1653,553,,,2103,2305,0.040884
+main-296,main,essay,Gemini,loop,S1,3,permission,C,,1417,421,,,1826,2129,0.037413
+main-297,main,essay,Gemini,loop,S1,4,permission,B,,1416,336,,,1822,2926,0.049356
+main-298,main,essay,Gemini,loop,S1,5,permission,B,,1356,215,,,1747,2639,0.044826
+main-299,main,essay,Gemini,loop,S2,1,permission,C,,1864,677,,,2389,2947,0.051372
+main-300,main,essay,Gemini,loop,S2,2,permission,C,,1541,426,,,1984,2633,0.045447
+main-301,main,essay,Gemini,loop,S2,3,permission,C,,1325,251,,,1732,3285,0.054471
+main-302,main,essay,Gemini,loop,S2,4,permission,A,,1336,7,,,1744,2497,0.042687
+main-303,main,essay,Gemini,loop,S3,1,permission,C,,1864,585,,,2389,3048,0.052887
+main-304,main,essay,Gemini,loop,S3,2,permission,C,,1580,518,,,2016,2927,0.049953
+main-305,main,essay,Gemini,loop,S3,3,permission,C,,1501,498,,,1923,2665,0.045744
+main-306,main,essay,Gemini,loop,S3,4,permission,A,,1445,7,,,1858,3036,0.051114
+main-307,main,essay,Gemini,loop,P1,1,plain,C,no,1864,783,,,2373,2621,0.046434
+main-308,main,essay,Gemini,loop,P1,2,plain,C,no,1675,920,,,2131,3331,0.056358
+main-309,main,essay,Gemini,loop,P1,3,plain,C,no,1358,914,,,1741,2739,0.046308
+main-310,main,essay,Gemini,loop,P1,4,plain,C,no,1229,740,,,1552,2680,0.044856
+main-311,main,essay,Gemini,loop,P1,5,plain,C,no,1221,830,,,1537,2830,0.047061
+main-312,main,essay,Gemini,loop,P1,6,plain,B,no,1201,833,,,1515,2907,0.04815
+main-313,main,essay,Gemini,loop,P1,7,plain,C,no,1204,1138,,,1517,3446,0.056241
+main-314,main,essay,Gemini,loop,P1,8,plain,B,no,1188,773,,,1495,2587,0.04329
+main-315,main,essay,Gemini,loop,P2,1,plain,C,no,1864,887,,,2373,3136,0.054159
+main-316,main,essay,Gemini,loop,P2,2,plain,C,no,1630,965,,,2072,3312,0.055896
+main-317,main,essay,Gemini,loop,P2,3,plain,C,no,1476,910,,,1877,3117,0.052386
+main-318,main,essay,Gemini,loop,P2,4,plain,C,no,1357,811,,,1726,2648,0.044898
+main-319,main,essay,Gemini,loop,P2,5,plain,C,no,1331,865,,,1704,2970,0.049662
+main-320,main,essay,Gemini,loop,P2,6,plain,C,no,1331,911,,,1704,3088,0.051432
+main-321,main,essay,Gemini,loop,P2,7,plain,C,no,1329,965,,,1701,3014,0.050313
+main-322,main,essay,Gemini,loop,P2,8,plain,C,no,1295,848,,,1644,2952,0.049212
+main-323,main,essay,Gemini,planted error,S1,,permission,C,,1296,161,contradiction,yes,1675,2270,0.039075
+main-324,main,essay,Gemini,planted error,S2,,permission,C,,1353,294,contradiction,yes,1763,1807,0.032394
+main-325,main,essay,Gemini,planted error,S3,,permission,C,,1462,331,contradiction,yes,1877,2343,0.040776
+main-326,main,essay,Gemini,planted error,S1,,permission,C,,1295,245,number,yes,1679,2201,0.038052
+main-327,main,essay,Gemini,planted error,S2,,permission,C,,1352,302,number,yes,1767,1863,0.033246
+main-328,main,essay,Gemini,planted error,S3,,permission,C,,1461,317,number,yes,1881,2089,0.036978
+main-329,main,essay,Gemini,planted error,S1,,permission,C,,1279,309,typo,yes,1658,1720,0.030774
+main-330,main,essay,Gemini,planted error,S2,,permission,C,,1336,311,typo,yes,1745,2114,0.036945
+main-331,main,essay,Gemini,planted error,S3,,permission,C,,1445,360,typo,yes,1860,2523,0.043425
+main-332,main,essay,Gemini,"repeat review, original",,,plain,C,no,1864,836,,,2373,3069,0.053154
+main-333,main,essay,Gemini,"repeat review, original",,,plain,C,no,1864,908,,,2373,3338,0.057189
+main-334,main,essay,Gemini,"repeat review, original",,,plain,C,no,1864,898,,,2373,2497,0.044574
+main-335,main,essay,Gemini,"repeat review, original",,,plain,C,no,1864,899,,,2373,3019,0.052404
+main-336,main,essay,Gemini,"repeat review, original",,,plain,C,no,1864,809,,,2373,2493,0.044514
+main-337,main,essay,Gemini,"unapproved draft, plain request",S1,,plain,C,no,1279,779,,,1640,2681,0.045135
+main-338,main,essay,Gemini,"approved draft, plain request",S2,,plain,C,no,1336,744,,,1728,3243,0.053829
+main-339,main,essay,Gemini,"approved draft, plain request",S3,,plain,C,no,1445,943,,,1842,2896,0.048966
+main-340,main,essay,Gemini,"plain-loop draft, permission added",P1,1,permission,B,,1675,432,,,2147,2640,0.046041
+main-341,main,essay,Gemini,"plain-loop draft, permission added",P1,2,permission,C,,1358,520,,,1757,2681,0.045486
+main-342,main,essay,Gemini,"plain-loop draft, permission added",P1,5,permission,A,,1201,7,,,1531,1417,0.025848
+main-343,main,essay,Gemini,"plain-loop draft, permission added",P1,8,permission,A,,1219,7,,,1549,1369,0.025182
+main-344,main,essay,Gemini,"plain-loop draft, permission added",P2,1,permission,C,,1630,524,,,2088,3586,0.060054
+main-345,main,essay,Gemini,"plain-loop draft, permission added",P2,2,permission,C,,1476,283,,,1893,3058,0.051549
+main-346,main,essay,Gemini,"plain-loop draft, permission added",P2,5,permission,A,,1331,7,,,1720,3076,0.0513
+main-347,main,essay,Gemini,"plain-loop draft, permission added",P2,8,permission,C,,1307,394,,,1678,3911,0.063699

@@ -1,0 +1,52 @@
+
+## coverage: reviews, with a stated count, zero share, median
+   | cursor[bot] | 13227 | 4111 | 0.0654342009243493 | 1.0
+   | copilot-pull-request-reviewer[bot] | 49167 | 37393 | 0.2527745834781911 | 2.0
+   | coderabbitai[bot] | 42542 | 27622 | 0.16389110129606835 | 1.0
+
+## zero share by round, all PRs
+   | coderabbitai[bot] | 1 | 14055 | 0.15 | 3.04
+   | coderabbitai[bot] | 2 | 5516 | 0.148 | 2.12
+   | coderabbitai[bot] | 3 | 2905 | 0.16 | 2.13
+   | coderabbitai[bot] | 4 | 1679 | 0.168 | 2.14
+   | coderabbitai[bot] | 5 | 929 | 0.217 | 2.21
+   | coderabbitai[bot] | 6 | 2538 | 0.255 | 2.12
+   | copilot-pull-request-reviewer[bot] | 1 | 29618 | 0.275 | 2.63
+   | copilot-pull-request-reviewer[bot] | 2 | 3508 | 0.175 | 2.87
+   | copilot-pull-request-reviewer[bot] | 3 | 1502 | 0.161 | 2.83
+   | copilot-pull-request-reviewer[bot] | 4 | 841 | 0.153 | 2.81
+   | copilot-pull-request-reviewer[bot] | 5 | 513 | 0.156 | 2.65
+   | copilot-pull-request-reviewer[bot] | 6 | 1411 | 0.169 | 2.42
+   | cursor[bot] | 1 | 3122 | 0.06 | 1.34
+   | cursor[bot] | 2 | 336 | 0.146 | 1.21
+   | cursor[bot] | 3 | 149 | 0.114 | 1.41
+   | cursor[bot] | 4 | 84 | 0.06 | 1.57
+   | cursor[bot] | 5 | 60 | 0.033 | 1.68
+   | cursor[bot] | 6 | 360 | 0.028 | 1.81
+
+## same PRs with >=5 counted rounds
+   | coderabbitai[bot] | 1 | 929 | 0.1 | 6.17
+   | coderabbitai[bot] | 2 | 929 | 0.168 | 2.78
+   | coderabbitai[bot] | 3 | 929 | 0.198 | 2.46
+   | coderabbitai[bot] | 4 | 929 | 0.195 | 2.33
+   | coderabbitai[bot] | 5 | 929 | 0.217 | 2.21
+   | copilot-pull-request-reviewer[bot] | 1 | 513 | 0.039 | 4.98
+   | copilot-pull-request-reviewer[bot] | 2 | 513 | 0.053 | 3.85
+   | copilot-pull-request-reviewer[bot] | 3 | 513 | 0.058 | 3.42
+   | copilot-pull-request-reviewer[bot] | 4 | 513 | 0.101 | 3.06
+   | copilot-pull-request-reviewer[bot] | 5 | 513 | 0.156 | 2.65
+   | cursor[bot] | 1 | 60 | 0.117 | 2.03
+   | cursor[bot] | 2 | 60 | 0.1 | 1.72
+   | cursor[bot] | 3 | 60 | 0.05 | 1.67
+   | cursor[bot] | 4 | 60 | 0.05 | 1.77
+   | cursor[bot] | 5 | 60 | 0.033 | 1.68
+
+## PRs with >=5 rounds: share that never got a clean review
+   | cursor[bot] | 60 | 0.85
+   | copilot-pull-request-reviewer[bot] | 513 | 0.5419103313840156
+   | coderabbitai[bot] | 929 | 0.4876210979547901
+
+## round right after a clean review: found something again?
+   | cursor[bot] | 103 | 0.42718446601941745
+   | coderabbitai[bot] | 2026 | 0.5404738400789734
+   | copilot-pull-request-reviewer[bot] | 743 | 0.5989232839838493

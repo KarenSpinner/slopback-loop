@@ -1,0 +1,11 @@
+measure,ai,human_account,sample
+Median words per line comment in the same PR,48,13.5,4762 PRs
+Median words per line comment with each project counted once,48,13,437 projects
+Share of PRs where AI was wordier,90%,,4762 PRs
+Average words per AI review: round 1,80,,4693 reviewer-PR pairs with 5+ rounds
+Average words per AI review: round 5,40,,4693 reviewer-PR pairs with 5+ rounds
+Copilot median words in same projects: Jul-Dec 2025,37,,146 projects
+Copilot median words in same projects: Jan-Mar 2026,50,,146 projects
+Same people median words: Jul-Dec 2025 then Jan-Mar 2026,,13 then 14,203 people
+AI share of discussion words where AI took part,67%,,144015 PRs
+Longest AI-only thread (comments),3,,all threads

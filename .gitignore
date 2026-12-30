@@ -1,0 +1,8 @@
+__pycache__/
+.DS_Store
+.env
+aidev/
+feedback-test/texts/
+feedback-test/calls/
+feedback-test/calls-repeat/
+charts/*.html

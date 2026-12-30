@@ -1,0 +1,178 @@
+test,article,ai,request,loop,rounds_completed,draft_words
+first,business article,Claude,permission,S1,0,1617
+first,business article,Claude,permission,S1,1,1005
+first,business article,Claude,permission,S2,0,1617
+first,business article,Claude,permission,S2,1,1127
+first,business article,Claude,permission,S3,0,1617
+first,business article,Claude,permission,S3,1,1107
+first,business article,Claude,plain,P1,0,1617
+first,business article,Claude,plain,P1,1,1030
+first,business article,Claude,plain,P1,2,758
+first,business article,Claude,plain,P1,3,773
+first,business article,Claude,plain,P1,4,853
+first,business article,Claude,plain,P1,5,1013
+first,business article,Claude,plain,P1,6,1114
+first,business article,Claude,plain,P1,7,1018
+first,business article,Claude,plain,P1,8,1109
+first,business article,Claude,plain,P1,9,1061
+first,business article,Claude,plain,P1,10,1099
+first,business article,Claude,plain,P2,0,1617
+first,business article,Claude,plain,P2,1,1014
+first,business article,Claude,plain,P2,2,1057
+first,business article,Claude,plain,P2,3,910
+first,business article,Claude,plain,P2,4,995
+first,business article,Claude,plain,P2,5,1099
+first,business article,Claude,plain,P2,6,1135
+first,business article,Claude,plain,P2,7,1192
+first,business article,Claude,plain,P2,8,1193
+first,business article,Claude,plain,P2,9,1124
+first,business article,Claude,plain,P2,10,1133
+first,business article,Claude,plain,P3,0,1617
+first,business article,Claude,plain,P3,1,1006
+first,business article,Claude,plain,P3,2,1002
+first,business article,Claude,plain,P3,3,876
+first,business article,Claude,plain,P3,4,941
+first,business article,Claude,plain,P3,5,934
+first,business article,Claude,plain,P3,6,1069
+first,business article,Claude,plain,P3,7,1101
+first,business article,Claude,plain,P3,8,1100
+first,business article,Claude,plain,P3,9,996
+first,business article,Claude,plain,P3,10,953
+main,business article,Gemini,permission,S1,0,1617
+main,business article,Gemini,permission,S1,1,1334
+main,business article,Gemini,permission,S1,2,1341
+main,business article,Gemini,permission,S2,0,1617
+main,business article,Gemini,permission,S2,1,1636
+main,business article,Gemini,permission,S2,2,1445
+main,business article,Gemini,permission,S3,0,1617
+main,business article,Gemini,permission,S3,1,1617
+main,business article,Gemini,permission,S3,2,1395
+main,business article,Gemini,plain,P1,0,1617
+main,business article,Gemini,plain,P1,1,1180
+main,business article,Gemini,plain,P1,2,1168
+main,business article,Gemini,plain,P1,3,1169
+main,business article,Gemini,plain,P1,4,1163
+main,business article,Gemini,plain,P1,5,1126
+main,business article,Gemini,plain,P1,6,1217
+main,business article,Gemini,plain,P1,7,1260
+main,business article,Gemini,plain,P1,8,1250
+main,business article,Gemini,plain,P2,0,1617
+main,business article,Gemini,plain,P2,1,1190
+main,business article,Gemini,plain,P2,2,1149
+main,business article,Gemini,plain,P2,3,1100
+main,business article,Gemini,plain,P2,4,1140
+main,business article,Gemini,plain,P2,5,1183
+main,business article,Gemini,plain,P2,6,1166
+main,business article,Gemini,plain,P2,7,1176
+main,business article,Gemini,plain,P2,8,1179
+main,essay,Claude,permission,S1,0,1864
+main,essay,Claude,permission,S1,1,1867
+main,essay,Claude,permission,S1,2,1628
+main,essay,Claude,permission,S2,0,1864
+main,essay,Claude,permission,S2,1,1806
+main,essay,Claude,permission,S3,0,1864
+main,essay,Claude,permission,S3,1,1869
+main,essay,Claude,permission,S3,2,1477
+main,essay,Claude,plain,P1,0,1864
+main,essay,Claude,plain,P1,1,1184
+main,essay,Claude,plain,P1,2,1011
+main,essay,Claude,plain,P1,3,1135
+main,essay,Claude,plain,P1,4,1074
+main,essay,Claude,plain,P1,5,1082
+main,essay,Claude,plain,P1,6,1054
+main,essay,Claude,plain,P1,7,985
+main,essay,Claude,plain,P1,8,1030
+main,essay,Claude,plain,P2,0,1864
+main,essay,Claude,plain,P2,1,1319
+main,essay,Claude,plain,P2,2,1173
+main,essay,Claude,plain,P2,3,1240
+main,essay,Claude,plain,P2,4,1386
+main,essay,Claude,plain,P2,5,1219
+main,essay,Claude,plain,P2,6,1167
+main,essay,Claude,plain,P2,7,1139
+main,essay,Claude,plain,P2,8,1238
+main,essay,Gemini,permission,S1,0,1864
+main,essay,Gemini,permission,S1,1,1653
+main,essay,Gemini,permission,S1,2,1417
+main,essay,Gemini,permission,S1,3,1416
+main,essay,Gemini,permission,S1,4,1356
+main,essay,Gemini,permission,S1,5,1279
+main,essay,Gemini,permission,S2,0,1864
+main,essay,Gemini,permission,S2,1,1541
+main,essay,Gemini,permission,S2,2,1325
+main,essay,Gemini,permission,S2,3,1336
+main,essay,Gemini,permission,S3,0,1864
+main,essay,Gemini,permission,S3,1,1580
+main,essay,Gemini,permission,S3,2,1501
+main,essay,Gemini,permission,S3,3,1445
+main,essay,Gemini,plain,P1,0,1864
+main,essay,Gemini,plain,P1,1,1675
+main,essay,Gemini,plain,P1,2,1358
+main,essay,Gemini,plain,P1,3,1229
+main,essay,Gemini,plain,P1,4,1221
+main,essay,Gemini,plain,P1,5,1201
+main,essay,Gemini,plain,P1,6,1204
+main,essay,Gemini,plain,P1,7,1188
+main,essay,Gemini,plain,P1,8,1219
+main,essay,Gemini,plain,P2,0,1864
+main,essay,Gemini,plain,P2,1,1630
+main,essay,Gemini,plain,P2,2,1476
+main,essay,Gemini,plain,P2,3,1357
+main,essay,Gemini,plain,P2,4,1331
+main,essay,Gemini,plain,P2,5,1331
+main,essay,Gemini,plain,P2,6,1329
+main,essay,Gemini,plain,P2,7,1295
+main,essay,Gemini,plain,P2,8,1307
+main,white paper,Claude,permission,S1,0,1681
+main,white paper,Claude,permission,S1,1,1555
+main,white paper,Claude,permission,S2,0,1681
+main,white paper,Claude,permission,S2,1,1478
+main,white paper,Claude,permission,S2,2,1592
+main,white paper,Claude,permission,S3,0,1681
+main,white paper,Claude,permission,S3,1,1522
+main,white paper,Claude,plain,P1,0,1681
+main,white paper,Claude,plain,P1,1,1188
+main,white paper,Claude,plain,P1,2,1359
+main,white paper,Claude,plain,P1,3,1449
+main,white paper,Claude,plain,P1,4,1559
+main,white paper,Claude,plain,P1,5,1887
+main,white paper,Claude,plain,P1,6,2158
+main,white paper,Claude,plain,P1,7,2447
+main,white paper,Claude,plain,P1,8,2619
+main,white paper,Claude,plain,P2,0,1681
+main,white paper,Claude,plain,P2,1,1206
+main,white paper,Claude,plain,P2,2,1644
+main,white paper,Claude,plain,P2,3,1930
+main,white paper,Claude,plain,P2,4,2135
+main,white paper,Claude,plain,P2,5,2392
+main,white paper,Claude,plain,P2,6,2372
+main,white paper,Claude,plain,P2,7,2312
+main,white paper,Claude,plain,P2,8,2419
+main,white paper,Gemini,permission,S1,0,1681
+main,white paper,Gemini,permission,S1,1,1554
+main,white paper,Gemini,permission,S1,2,1264
+main,white paper,Gemini,permission,S2,0,1681
+main,white paper,Gemini,permission,S2,1,1606
+main,white paper,Gemini,permission,S2,2,1205
+main,white paper,Gemini,permission,S3,0,1681
+main,white paper,Gemini,permission,S3,1,1648
+main,white paper,Gemini,permission,S3,2,1343
+main,white paper,Gemini,permission,S3,3,1396
+main,white paper,Gemini,plain,P1,0,1681
+main,white paper,Gemini,plain,P1,1,1407
+main,white paper,Gemini,plain,P1,2,1441
+main,white paper,Gemini,plain,P1,3,1578
+main,white paper,Gemini,plain,P1,4,1731
+main,white paper,Gemini,plain,P1,5,1939
+main,white paper,Gemini,plain,P1,6,2219
+main,white paper,Gemini,plain,P1,7,2335
+main,white paper,Gemini,plain,P1,8,2312
+main,white paper,Gemini,plain,P2,0,1681
+main,white paper,Gemini,plain,P2,1,1520
+main,white paper,Gemini,plain,P2,2,1460
+main,white paper,Gemini,plain,P2,3,1612
+main,white paper,Gemini,plain,P2,4,1838
+main,white paper,Gemini,plain,P2,5,2036
+main,white paper,Gemini,plain,P2,6,2196
+main,white paper,Gemini,plain,P2,7,2183
+main,white paper,Gemini,plain,P2,8,2262

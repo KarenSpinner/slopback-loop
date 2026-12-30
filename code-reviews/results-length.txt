@@ -1,0 +1,135 @@
+
+## 1 inline comments that start a thread: who, n, median visible words, median all words, p90
+   | other bot | 11541 | 22.0 | 23.0 | 90.0
+   | human acct | 68088 | 12.0 | 12.0 | 38.0
+   | AI | 111648 | 49.0 | 56.0 | 86.0
+
+## 1b by AI reviewer
+   | Copilot | 60795 | 46.0 | 46.0
+   | coderabbitai[bot] | 17874 | 39.0 | 80.0
+   | chatgpt-codex-connector[bot] | 10319 | 78.0 | 78.0
+   | gemini-code-assist[bot] | 6212 | 48.0 | 49.0
+   | cursor[bot] | 5144 | 69.0 | 72.0
+   | greptile-apps[bot] | 4377 | 74.0 | 84.0
+   | cubic-dev-ai[bot] | 2308 | 29.0 | 44.0
+   | devin-ai-integration[bot] | 1333 | 89.0 | 137.0
+   | claude[bot] | 1166 | 57.0 | 59.0
+   | qodo-code-review[bot] | 543 | 41.0 | 59.0
+   | sourcery-ai[bot] | 538 | 37.5 | 66.0
+   | graphite-app[bot] | 512 | 65.0 | 65.0
+
+## 2 same reviewer over time (quarter, reviewer, n, inline median, )
+   | 2025-04-01 | Copilot | 1233 | 24.0 | 24.0
+   | 2025-07-01 | Copilot | 4722 | 29.0 | 29.0
+   | 2025-10-01 | Copilot | 17961 | 41.0 | 41.0
+   | 2026-01-01 | Copilot | 36187 | 51.0 | 51.0
+   | 2026-04-01 | Copilot | 691 | 50.0 | 50.0
+   | 2025-07-01 | chatgpt-codex-connector[bot] | 394 | 91.0 | 91.0
+   | 2025-10-01 | chatgpt-codex-connector[bot] | 1349 | 93.0 | 93.0
+   | 2026-01-01 | chatgpt-codex-connector[bot] | 8439 | 76.0 | 76.0
+   | 2025-04-01 | coderabbitai[bot] | 854 | 39.0 | 75.0
+   | 2025-07-01 | coderabbitai[bot] | 4177 | 33.0 | 74.0
+   | 2025-10-01 | coderabbitai[bot] | 3590 | 45.0 | 84.0
+   | 2026-01-01 | coderabbitai[bot] | 9126 | 41.0 | 82.0
+   | 2025-07-01 | cursor[bot] | 564 | 51.0 | 53.0
+   | 2025-10-01 | cursor[bot] | 887 | 64.0 | 65.0
+   | 2026-01-01 | cursor[bot] | 3594 | 73.0 | 75.0
+   | 2025-07-01 | gemini-code-assist[bot] | 1459 | 44.0 | 44.0
+   | 2025-10-01 | gemini-code-assist[bot] | 1572 | 50.0 | 50.0
+   | 2026-01-01 | gemini-code-assist[bot] | 2970 | 49.0 | 51.0
+   | 2025-01-01 | greptile-apps[bot] | 237 | 15.0 | 15.0
+   | 2025-04-01 | greptile-apps[bot] | 273 | 16.0 | 16.0
+   | 2026-01-01 | greptile-apps[bot] | 3562 | 84.0 | 96.0
+
+## 2b humans over time
+   | 2025-01-01 | 996 | 9.0 | 12.236947791164658
+   | 2025-04-01 | 5702 | 11.0 | 16.045948789898283
+   | 2025-07-01 | 15359 | 11.0 | 16.410443388241422
+   | 2025-10-01 | 19067 | 12.0 | 17.892379503854826
+   | 2026-01-01 | 26058 | 14.0 | 19.807352828306087
+   | 2026-04-01 | 890 | 19.0 | 27.96516853932584
+
+## 2c PR description by agent, quarter
+   | Claude_Code | 2025-04-01 | 3493 | 111.0 | 112.0
+   | Claude_Code | 2025-07-01 | 13490 | 139.0 | 140.0
+   | Claude_Code | 2025-10-01 | 25310 | 135.0 | 136.0
+   | Claude_Code | 2026-01-01 | 130016 | 124.0 | 125.0
+   | Copilot | 2025-04-01 | 3013 | 195.0 | 226.0
+   | Copilot | 2025-07-01 | 15049 | 232.0 | 257.0
+   | Copilot | 2025-10-01 | 32769 | 154.0 | 267.0
+   | Copilot | 2026-01-01 | 47552 | 126.0 | 194.0
+   | Cursor | 2025-04-01 | 544 | 86.5 | 88.0
+   | Cursor | 2025-07-01 | 3244 | 57.0 | 58.0
+   | Cursor | 2025-10-01 | 2809 | 69.0 | 69.0
+   | Cursor | 2026-01-01 | 6310 | 96.0 | 97.0
+   | Devin | 2025-01-01 | 1604 | 70.0 | 70.5
+   | Devin | 2025-04-01 | 2285 | 117.0 | 117.0
+   | Devin | 2025-07-01 | 1450 | 285.0 | 286.0
+   | Devin | 2025-10-01 | 2545 | 258.0 | 258.0
+   | Devin | 2026-01-01 | 3263 | 252.0 | 253.0
+   | Google_Jules | 2025-07-01 | 520 | 35.5 | 35.5
+   | Google_Jules | 2025-10-01 | 1952 | 62.0 | 62.0
+   | Google_Jules | 2026-01-01 | 959 | 78.0 | 79.0
+   | OpenAI_Codex | 2025-04-01 | 14894 | 28.0 | 28.0
+   | OpenAI_Codex | 2025-07-01 | 19678 | 33.0 | 33.0
+   | OpenAI_Codex | 2025-10-01 | 5776 | 43.0 | 43.0
+   | OpenAI_Codex | 2026-01-01 | 22383 | 103.0 | 104.0
+
+## 3 rounds: same AI reviewer, same PR, exactly those with >=5 rounds: round,n,median words,mean,mean findings
+   | 1 | 6590 | 24.0 | 69.0 | 1.22
+   | 2 | 6590 | 21.0 | 47.0 | 0.95
+   | 3 | 6590 | 21.0 | 45.0 | 0.9
+   | 4 | 6590 | 21.0 | 43.0 | 0.87
+   | 5 | 6590 | 21.0 | 43.0 | 0.85
+
+## 3b by reviewer
+   | chatgpt-codex-connector[bot] | 1 | 557 | 15.0 | 68.0
+   | chatgpt-codex-connector[bot] | 2 | 557 | 15.0 | 66.0
+   | chatgpt-codex-connector[bot] | 3 | 557 | 15.0 | 66.0
+   | chatgpt-codex-connector[bot] | 5 | 557 | 15.0 | 63.0
+   | coderabbitai[bot] | 1 | 1128 | 21.0 | 99.0
+   | coderabbitai[bot] | 2 | 1128 | 4.0 | 47.0
+   | coderabbitai[bot] | 3 | 1128 | 4.0 | 42.0
+   | coderabbitai[bot] | 5 | 1128 | 4.0 | 32.0
+   | copilot-pull-request-reviewer[bot] | 1 | 561 | 132.0 | 198.0
+   | copilot-pull-request-reviewer[bot] | 2 | 561 | 33.0 | 107.0
+   | copilot-pull-request-reviewer[bot] | 3 | 561 | 33.0 | 97.0
+   | copilot-pull-request-reviewer[bot] | 5 | 561 | 33.0 | 86.0
+   | copilot-swe-agent[bot] | 1 | 3356 | 21.0 | 26.0
+   | copilot-swe-agent[bot] | 2 | 3356 | 20.0 | 25.0
+   | copilot-swe-agent[bot] | 3 | 3356 | 20.0 | 24.0
+   | copilot-swe-agent[bot] | 5 | 3356 | 20.0 | 26.0
+   | cursor[bot] | 1 | 297 | 51.0 | 88.0
+   | cursor[bot] | 2 | 297 | 48.0 | 72.0
+   | cursor[bot] | 3 | 297 | 50.0 | 70.0
+   | cursor[bot] | 5 | 297 | 56.0 | 77.0
+   | devin-ai-integration[bot] | 1 | 262 | 26.0 | 67.0
+   | devin-ai-integration[bot] | 2 | 262 | 16.0 | 50.0
+   | devin-ai-integration[bot] | 3 | 262 | 16.0 | 50.0
+   | devin-ai-integration[bot] | 5 | 262 | 16.0 | 45.0
+
+## 4 inline replies: replier -> thread starter, n, median words of reply
+   | AI -> human acct | 46107 | 21.0 | 12.0
+   | human acct -> human acct | 19161 | 14.0 | 17.0
+   | human acct -> AI | 12718 | 14.0 | 58.0
+   | AI -> AI | 9013 | 26.0 | 52.0
+   | bot -> human acct | 466 | 12.0 | 8.0
+   | human acct -> bot | 451 | 10.0 | 28.0
+   | bot -> bot | 198 | 32.5 | 35.0
+   | bot -> AI | 187 | 34.0 | 55.0
+   | AI -> bot | 45 | 39.0 | 60.0
+
+## 4b AI answering a different AI
+   | devin-ai-integration[bot] | greptile-apps[bot] | 96 | 25.5
+   | devin-ai-integration[bot] | chatgpt-codex-connector[bot] | 78 | 40.0
+   | devin-ai-integration[bot] | coderabbitai[bot] | 66 | 38.5
+   | Copilot | coderabbitai[bot] | 42 | 27.5
+   | qodo-code-review[bot] | gemini-code-assist[bot] | 30 | 69.5
+   | cursor[bot] | coderabbitai[bot] | 22 | 62.5
+   | qodo-code-review[bot] | coderabbitai[bot] | 17 | 32.0
+   | cursor[bot] | Copilot | 10 | 63.5
+   | devin-ai-integration[bot] | graphite-app[bot] | 10 | 29.0
+   | chatgpt-codex-connector[bot] | Copilot | 8 | 28.0
+
+## 5 per PR with any AI review: PRs, median words in all discussion, AI share of words, share PRs with no human-account words
+   | 144015 | 191.0 | 0.6735728678924614 | 0.4699441030448217 | 756.0 | 62612

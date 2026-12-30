@@ -1,0 +1,64 @@
+
+## A same PR: AI median vs human-account median (thread starters)
+   | 4762 | 48.0 | 13.5 | 0.8998320033599329 | 3.4
+
+## A2 each repo counts once
+   | 437 | 48.0 | 13.0 | 0.9839816933638444
+
+## A3 concentration: top repos share of human / AI starters
+   | dotnet/runtime | 2299 | 771
+   | github/gh-aw | 2277 | 4261
+   | microsoft/aspire | 1537 | 1051
+   | dotnet/roslyn | 901 | 3
+   | microsoft/typespec | 899 | 4
+
+## B same repos, 2025 (Jul-Dec) vs 2026 Q1: Copilot
+   | 146 | 37.0 | 50.0 | 0.821917808219178
+
+## B same repos, 2025 (Jul-Dec) vs 2026 Q1: cursor[bot]
+   | 14 | 59.75 | 74.5 | 0.7857142857142857
+
+## B same repos, 2025 (Jul-Dec) vs 2026 Q1: greptile-apps[bot]
+   | 1 | 21.0 | 62.0 | 1.0
+
+## B same repos, 2025 (Jul-Dec) vs 2026 Q1: chatgpt-codex-connector[bot]
+   | 9 | 94.0 | 75.0 | 0.2222222222222222
+
+## B same repos, 2025 (Jul-Dec) vs 2026 Q1: coderabbitai[bot]
+   | 33 | 43.0 | 39.0 | 0.5151515151515151
+
+## B same repos, 2025 (Jul-Dec) vs 2026 Q1: HUMAN
+   | 205 | 13.0 | 14.0 | 0.5170731707317073
+
+## B2 human same people, 2025H2 vs 2026Q1
+   | 203 | 13.0 | 14.0 | 0.5073891625615764 | 0.43349753694581283
+
+## C AI-only threads by length
+   | 1 | 97180
+   | 2 | 4559
+   | 3 | 117
+
+## C2 word count by position in AI-only threads with >=4 posts
+
+## C2b position in human-only threads >=4
+   | 1 | 844 | 21.0
+   | 2 | 844 | 23.5
+   | 3 | 844 | 24.0
+   | 4 | 844 | 20.0
+   | 5 | 396 | 22.0
+   | 6 | 192 | 24.5
+
+## C3 AI->AI pairs incl same name
+   | Copilot | Copilot | 6182 | 571
+   | coderabbitai[bot] | coderabbitai[bot] | 1193 | 162
+   | devin-ai-integration[bot] | devin-ai-integration[bot] | 443 | 38
+   | chatgpt-codex-connector[bot] | chatgpt-codex-connector[bot] | 304 | 64
+   | claude[bot] | claude[bot] | 173 | 4
+   | cubic-dev-ai[bot] | cubic-dev-ai[bot] | 111 | 15
+
+## D rounds, real reviewers only (excl coding agents), >=5 rounds: words, inline findings
+   | 1 | 4693 | 20.0 | 80.0 | 1.05
+   | 2 | 4693 | 10.0 | 48.0 | 0.62
+   | 3 | 4693 | 10.0 | 44.0 | 0.54
+   | 4 | 4693 | 7.0 | 41.0 | 0.49
+   | 5 | 4693 | 10.0 | 40.0 | 0.46

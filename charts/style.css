@@ -1,0 +1,7 @@
+/* Layout: one column of five figures, each a self-contained panel that can be exported as an image. */
+:root {
+  --bg: #f4f4f1; --surface: #fcfcfb; --ink: #0b0b0b; --ink-2: #52514e; --ink-3: #7b7a74;
+  --grid: #e6e5df; --rule: #d7d6cf; --s1: #1ea366; --s2: #54534e; --neutral: #c9c8c0;
+  --serif: "IBM Plex Serif", Georgia, "Times New Roman", serif;
+  --sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
